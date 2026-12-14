@@ -5,13 +5,13 @@
 
   <ItemGroup Label="Microsoft">
     <PackageVersion Include="Microsoft.Bcl.HashCode" Version="6.0.0" />
-    <PackageVersion Include="System.Collections.Immutable" Version="11.0.0" />
+    <PackageVersion Include="System.Collections.Immutable" Version="11.0.1" />
     <PackageVersion Include="System.Memory" Version="4.6.3" />
     <PackageVersion Include="System.Text.Json" Version="10.0.13" />
   </ItemGroup>
 
   <ItemGroup Label="Singulink">
-    <PackageVersion Include="Singulink.Collections" Version="4.0.2" />
+    <PackageVersion Include="Singulink.Collections" Version="5.0.0" />
     <PackageVersion Include="Singulink.Enums" Version="3.0.0" />
   </ItemGroup>
 
