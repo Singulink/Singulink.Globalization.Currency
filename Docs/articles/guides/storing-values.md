@@ -1,5 +1,3 @@
-<div class="article">
-
 # Storing Monetary Values
 
 Store a monetary value as its amount and its currency code, never as culture-formatted text. For JSON, the library's System.Text.Json converters do this with no setup, for single values and for money bags. For a database, store two columns and rebuild the value when you read it back. Where a single piece of text is needed, store the value in the [round-trip format](formatting.md#round-trip-text).
@@ -462,5 +460,3 @@ Continue with these related articles:
 - [Why Two USD Currencies Are Not Equal](../concepts/currency-identity.md) - Why the registry you read with matters.
 - [Money Bags](money-bags.md) - The bag types and their operations.
 - [Why Did This Throw?](why-did-this-throw.md) - The exceptions a lookup, a constructor or a converter can throw.
-
-</div>

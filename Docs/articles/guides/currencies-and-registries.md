@@ -1,5 +1,3 @@
-<div class="article">
-
 # Currencies and Registries
 
 This guide covers the <xref:Singulink.Globalization.Currency> type, how currencies are organized into registries, the lifecycle of the default registry, and how to define custom currencies for things like cryptocurrencies or loyalty points.
@@ -192,5 +190,3 @@ Continue with these related articles:
 - [How Names and Symbols Are Localized](../concepts/localization.md) - How names and symbols are resolved for a culture.
 - [CLDR Currency Data](cldr-data.md) - Registering CLDR data and choosing which currency types to include.
 - [Money Bags](money-bags.md) - Bags and their registries.
-
-</div>

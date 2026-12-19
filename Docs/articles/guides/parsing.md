@@ -1,5 +1,3 @@
-<div class="article">
-
 # Parsing
 
 Parsing turns text like `USD 1,234.50` or `$1,234.50` back into a <xref:Singulink.Globalization.MonetaryValue>. This guide covers the parsing methods, the <xref:Singulink.Globalization.MonetaryStyles> flags that control what is accepted, and how the currency is identified from a code or symbol.
@@ -124,5 +122,3 @@ Continue with these related articles:
 - [Formatting](formatting.md) - The formats that parsing mirrors.
 - [Currencies and Registries](currencies-and-registries.md) - Custom currencies and custom registries.
 - [How Names and Symbols Are Localized](../concepts/localization.md) - How the local and unambiguous symbols are determined for a culture.
-
-</div>

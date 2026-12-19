@@ -1,5 +1,3 @@
-<div class="article">
-
 # Why Did This Throw?
 
 The library throws instead of guessing whenever money could come out wrong. Find the exception or the message in front of you below: each section shows the code that throws, why, and the fix, and links to the page that has the full rule.
@@ -195,5 +193,3 @@ A currency in the registry has a code or symbol with a digit, whitespace, a sign
 | "specifies invalid rounding information for currency" | Keep decimal digits between 0 and 28 and units at zero or above |
 
 See [Validation](data-providers.md#validation).
-
-</div>

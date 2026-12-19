@@ -1,5 +1,3 @@
-<div class="article">
-
 # How Names and Symbols Are Localized
 
 Currency names and symbols depend on the culture. This article explains where localized names and symbols come from, how they are resolved for a culture, and how that affects formatting and parsing.
@@ -83,5 +81,3 @@ These articles cover the related topics in more depth:
 - [Currencies and Registries](../guides/currencies-and-registries.md) - Custom currencies and localizers.
 - [CLDR Currency Data](../guides/cldr-data.md) - Platform-independent localization data.
 - [Implementing a Data Provider](../guides/data-providers.md) - Supplying localization entries.
-
-</div>

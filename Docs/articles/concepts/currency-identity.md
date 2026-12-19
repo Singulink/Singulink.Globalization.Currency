@@ -1,5 +1,3 @@
-<div class="article">
-
 # Why Two USD Currencies Are Not Equal
 
 A <xref:Singulink.Globalization.Currency> is compared by reference, not by code. Two currency objects with the code `USD` are two different currencies unless they are the same object. This article explains why the library works this way, what it means in practice, and how to avoid the situations where it bites.
@@ -89,5 +87,3 @@ These articles cover the related topics in more depth:
 - [Currencies and Registries](../guides/currencies-and-registries.md) - The default registry lifecycle and custom registries.
 - [Monetary Values](../guides/monetary-values.md) - Equality and comparison semantics.
 - [CLDR Currency Data](../guides/cldr-data.md) - Loading data once and sharing it.
-
-</div>

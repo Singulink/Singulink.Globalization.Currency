@@ -1,5 +1,3 @@
-<div class="article">
-
 # CLDR Currency Data
 
 The `Singulink.Globalization.Currency.Cldr` package embeds currency data from the Unicode Common Locale Data Repository (CLDR), the same source that ICU and most operating systems derive their locale data from. This guide explains what the package adds over the system data, how to register it, and how its versioning works.
@@ -101,5 +99,3 @@ Continue with these related articles:
 - [Rounding and Allocation](rounding-and-allocation.md) - Using the cash rounding rules the data provides.
 - [Implementing a Data Provider](data-providers.md) - Supplying currency data from another source.
 - [Currencies and Registries](currencies-and-registries.md) - The default registry lifecycle.
-
-</div>

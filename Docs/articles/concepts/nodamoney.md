@@ -1,5 +1,3 @@
-<div class="article">
-
 # Comparison with NodaMoney
 
 NodaMoney and Singulink.Globalization.Currency both give .NET a money type that carries its currency. They make different choices about rounding, defaults and global state, and this page shows those choices side by side so that you can pick the library that fits your application.
@@ -385,5 +383,3 @@ These articles cover this library's side of the comparison in more depth:
 - [Rounding and Allocation](../guides/rounding-and-allocation.md) - When and how amounts are rounded and split.
 - [Formatting](../guides/formatting.md) - The format strings and what they write.
 - [Why Two USD Currencies Are Not Equal](currency-identity.md) - How currencies and registries relate.
-
-</div>

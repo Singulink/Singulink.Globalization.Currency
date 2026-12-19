@@ -1,5 +1,3 @@
-<div class="article">
-
 # Getting Started
 
 This guide walks through the core types in a few minutes: getting a currency, creating and combining monetary values, formatting and parsing them, and collecting values in more than one currency. Each section points to the in-depth guide for that area.
@@ -123,5 +121,3 @@ Continue with these related articles:
 - [Monetary Values](monetary-values.md) - Operators, comparison, equality and the default value.
 - [Rounding and Allocation](rounding-and-allocation.md) - Rounding policies, cash rounding and splitting amounts.
 - [Formatting](formatting.md) and [Parsing](parsing.md) - Converting values to and from strings.
-
-</div>

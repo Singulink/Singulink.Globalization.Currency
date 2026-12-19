@@ -1,5 +1,3 @@
-<div class="article">
-
 # Monetary Values
 
 <xref:Singulink.Globalization.MonetaryValue> is an immutable struct that pairs a <xref:System.Decimal> amount with a <xref:Singulink.Globalization.Currency>. This guide covers creating values, arithmetic and comparison, the special default value, and the helpers for working with amounts safely.
@@ -137,5 +135,3 @@ Continue with these related articles:
 - [Formatting](formatting.md) - The format string grammar and culture behavior.
 - [Money Bags](money-bags.md) - Collections of values in several currencies.
 - [Why Two USD Currencies Are Not Equal](../concepts/currency-identity.md) - Why the currency instance, not just the code, determines equality.
-
-</div>

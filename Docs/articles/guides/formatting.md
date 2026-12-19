@@ -1,5 +1,3 @@
-<div class="article">
-
 # Formatting
 
 Monetary values format through the standard <xref:System.IFormattable> and <xref:System.ISpanFormattable> interfaces, so they work with string interpolation, `string.Format` and span-based APIs. This guide explains the format string grammar, how the culture influences the output, and how currencies and money bags format.
@@ -206,5 +204,3 @@ Continue with these related articles:
 - [Parsing](parsing.md) - Reading values back from strings.
 - [How Names and Symbols Are Localized](../concepts/localization.md) - Where the localized symbols come from.
 - [Money Bags](money-bags.md) - The bag types and their operations.
-
-</div>

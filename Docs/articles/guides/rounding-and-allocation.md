@@ -1,5 +1,3 @@
-<div class="article">
-
 # Rounding and Allocation
 
 Monetary amounts keep full precision until you decide otherwise. This guide covers the rounding rules attached to currencies, the difference between standard and cash rounding, and how to split a value into parts without losing or inventing minor units.
@@ -158,5 +156,3 @@ Continue with these related articles:
 - [Monetary Values](monetary-values.md) - Arithmetic, comparison and the default value.
 - [CLDR Currency Data](cldr-data.md) - Where cash rounding rules come from.
 - [Money Bags](money-bags.md) - Rounding every value in a bag at once.
-
-</div>

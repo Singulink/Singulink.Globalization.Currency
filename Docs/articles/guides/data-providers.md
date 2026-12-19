@@ -1,5 +1,3 @@
-<div class="article">
-
 # Implementing a Data Provider
 
 Currency data packages supply their data to the core library through the <xref:Singulink.Globalization.ICurrencyDataProvider> interface from the `Singulink.Globalization.Currency.DataProviders` package. This guide describes the contract so that you can supply currency data from another source, such as a database, a configuration file, or a feed your application downloads at runtime.
@@ -109,5 +107,3 @@ Continue with these related articles:
 - [CLDR Currency Data](cldr-data.md) - The provider that ships with the library.
 - [How Names and Symbols Are Localized](../concepts/localization.md) - How the resolved names and symbols are used.
 - [Currencies and Registries](currencies-and-registries.md) - Registering a provider as the default.
-
-</div>

@@ -1,5 +1,3 @@
-<div class="article">
-
 # Money Bags
 
 A money bag is a collection that holds one <xref:Singulink.Globalization.MonetaryValue> per currency. It is the type to reach for whenever an amount can be spread across currencies: a multi-currency account balance, a shopping cart that accepts several currencies, or a report total. This guide covers the four bag types, how values combine, and the operations they support.
@@ -106,5 +104,3 @@ Continue with these related articles:
 - [Monetary Values](monetary-values.md) - The values a bag contains.
 - [Currencies and Registries](currencies-and-registries.md) - Restricting a bag to a registry.
 - [Formatting](formatting.md) - Bag format strings.
-
-</div>
